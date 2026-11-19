@@ -1,2 +1,8 @@
+[Applications][brave-browser]
+Seen=true
+
+[Applications][com.anthropic.Claude]
+Seen=true
+
 [Applications][com.nextcloud.desktopclient.nextcloud]
 Seen=true
