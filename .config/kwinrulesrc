@@ -1,0 +1,10 @@
+[242db715-c9ae-48b9-9e0e-60540d7b24ba]
+Description=Keep KeePass on top
+above=true
+aboverule=3
+wmclass=KeePassXC
+wmclassmatch=2
+
+[General]
+Order=242db715-c9ae-48b9-9e0e-60540d7b24ba
+rules=
